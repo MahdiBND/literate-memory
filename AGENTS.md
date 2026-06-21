@@ -1,4 +1,4 @@
-# [Project Name]
+# News Report
 
 > **Universal agent entry point.** Any agent reading this repository cold starts here.
 > This file is both orientation reference and onboarding orchestrator.
